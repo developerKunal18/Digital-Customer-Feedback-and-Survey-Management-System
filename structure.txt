@@ -1,0 +1,33 @@
+1. Project features
+- Register customers.
+- Create surveys with multiple questions.
+- Support rating and text-based questions.
+- Activate or deactivate surveys.
+- Collect customer feedback.
+- Validate rating answers between 1 and 5.
+- Prevent duplicate submissions by the same customer for a survey.
+- View individual survey responses.
+- Calculate average ratings.
+- Identify highest- and lowest-rated questions.
+- View customer feedback history.
+- Export feedback reports to CSV.
+
+2. Project folder structure
+Customer_Feedback_System/
+│
+├── data/
+│   ├── customers.json
+│   ├── surveys.json
+│   └── responses.json
+│
+├── services/
+│   ├── __init__.py
+│   ├── storage.py
+│   └── feedback_manager.py
+│
+├── exports/
+│
+├── main.py
+├── requirements.txt
+├── .gitignore
+└── README.md
