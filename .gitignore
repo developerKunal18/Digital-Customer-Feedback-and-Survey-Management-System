@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Ignore customer information and feedback records
+data/*.json
+
+# Ignore generated reports
+exports/*.csv
